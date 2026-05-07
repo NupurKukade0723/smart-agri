@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Agri Market | Single Page App</title>
+    <!-- Fonts: Outfit (Headings) and Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo" data-target="home">
+                <i class="ph-fill ph-plant"></i>
+                Smart Agri Market
+            </a>
+            <nav class="nav-links">
+                <a href="#" class="nav-link active" data-target="home">Home</a>
+                <a href="#" class="nav-link" data-target="features">Features</a>
+                <a href="#" class="nav-link" data-target="marketplace">Marketplace</a>
+                <a href="#" class="nav-link" data-target="dashboard">Dashboard</a>
+                <a href="#" class="nav-link" data-target="smart">Smart Features</a>
+                <a href="#" class="nav-link" data-target="contact">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="#" class="btn-text nav-link" data-target="auth">Login</a>
+                <a href="#" class="btn-primary btn-small nav-link" data-target="auth">Register</a>
+            </div>
+            <button class="mobile-menu-btn">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+    </header>
+
+    <main id="app-content">
+
+        <!-- ================= HOME PAGE ================= -->
+        <section id="view-home" class="page-section active">
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="hero-overlay"></div>
+                <div class="container hero-content">
+                    <span class="badge">Connecting Farmers Directly to Buyers</span>
+                    <h1>Smart Farming.<br>Direct Selling.<br>Better Profits.</h1>
+                    <p>Connecting farmers and buyers without middlemen using technology</p>
+                    <div class="hero-buttons">
+                        <button class="btn-primary" onclick="navigateTo('marketplace')">Explore Marketplace</button>
+                        <button class="btn-secondary" onclick="navigateTo('auth')">Register as Farmer</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Main Functions -->
+            <section class="main-functions section">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>Our Main Functions</h2>
+                        <p>Everything you need for a modern agricultural marketplace.</p>
+                    </div>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="icon-wrapper"><i class="ph-duotone ph-upload-simple"></i></div>
+                            <h3>Farmer Uploads</h3>
+                            <p>Farmer can upload crops with price and quantity easily.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="icon-wrapper"><i class="ph-duotone ph-magnifying-glass"></i></div>
+                            <h3>Buyer Search</h3>
+                            <p>Buyer can search and purchase crops directly.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="icon-wrapper"><i class="ph-duotone ph-trend-up"></i></div>
+                            <h3>Live Updates</h3>
+                            <p>Live market price updates.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="icon-wrapper"><i class="ph-duotone ph-cloud-sun"></i></div>
+                            <h3>Smart Suggestions</h3>
+                            <p>Weather-based crop suggestions.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="icon-wrapper"><i class="ph-duotone ph-truck"></i></div>
+                            <h3>Order Tracking</h3>
+                            <p>Order tracking system.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="icon-wrapper"><i class="ph-duotone ph-credit-card"></i></div>
+                            <h3>Secure Payments</h3>
+                            <p>Secure online payments.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- How It Works Section -->
+            <section class="how-it-works section bg-light">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>How It Works</h2>
+                        <p>A simple, transparent process for both farmers and buyers.</p>
+                    </div>
+                    <div class="steps-grid">
+                        <div class="step-card">
+                            <div class="step-number">01</div>
+                            <div class="step-icon"><i class="ph-duotone ph-plant"></i></div>
+                            <h3>Farmer adds crop</h3>
+                            <p>Farmers list their fresh crops, setting details and fair prices.</p>
+                        </div>
+                        <div class="step-arrow"><i class="ph ph-caret-double-right"></i></div>
+                        <div class="step-card">
+                            <div class="step-number">02</div>
+                            <div class="step-icon"><i class="ph-duotone ph-shopping-cart"></i></div>
+                            <h3>Buyer places order</h3>
+                            <p>Buyers browse verified listings and place secure orders.</p>
+                        </div>
+                        <div class="step-arrow"><i class="ph ph-caret-double-right"></i></div>
+                        <div class="step-card">
+                            <div class="step-number">03</div>
+                            <div class="step-icon"><i class="ph-duotone ph-truck"></i></div>
+                            <h3>Delivery and payment</h3>
+                            <p>Secure payments and direct delivery from farm to door.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Marketplace Preview -->
+            <section class="marketplace-preview section">
+                <div class="container">
+                    <div class="section-title" style="display: flex; justify-content: space-between; align-items: flex-end; text-align: left; flex-wrap: wrap; gap: 16px;">
+                        <div>
+                            <h2>Marketplace Preview</h2>
+                            <p>Fresh crops added recently by our farmers.</p>
+                        </div>
+                        <button class="btn-outline" onclick="navigateTo('marketplace')">View All</button>
+                    </div>
+                    <div class="market-grid">
+                        <div class="crop-card">
+                            <div class="crop-img">
+                                <img src="assets/tomatoes.png" alt="Tomatoes" onerror="this.src='https://placehold.co/400x300/143D32/FFFFFF?text=Tomatoes'">
+                                <span class="crop-badge">Organic</span>
+                            </div>
+                            <div class="crop-info">
+                                <h3>Farm Fresh Tomatoes</h3>
+                                <div class="crop-price-row">
+                                    <span class="price">$3.50 <span>/ kg</span></span>
+                                    <button class="btn-buy" onclick="alert('Please register to buy.')"><i class="ph-bold ph-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="crop-card">
+                            <div class="crop-img">
+                                <img src="assets/wheat.png" alt="Wheat" onerror="this.src='https://placehold.co/400x300/143D32/FFFFFF?text=Wheat'">
+                                <span class="crop-badge">Premium</span>
+                            </div>
+                            <div class="crop-info">
+                                <h3>Golden Wheat</h3>
+                                <div class="crop-price-row">
+                                    <span class="price">$1.20 <span>/ kg</span></span>
+                                    <button class="btn-buy" onclick="alert('Please register to buy.')"><i class="ph-bold ph-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="crop-card">
+                            <div class="crop-img">
+                                <img src="assets/potatoes.png" alt="Potatoes" onerror="this.src='https://placehold.co/400x300/143D32/FFFFFF?text=Potatoes'">
+                                <span class="crop-badge">Fresh</span>
+                            </div>
+                            <div class="crop-info">
+                                <h3>Organic Potatoes</h3>
+                                <div class="crop-price-row">
+                                    <span class="price">$2.10 <span>/ kg</span></span>
+                                    <button class="btn-buy" onclick="alert('Please register to buy.')"><i class="ph-bold ph-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Statistics Section -->
+            <section class="statistics section">
+                <div class="container">
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <i class="ph-fill ph-users"></i>
+                            <h3>500+</h3>
+                            <p>Farmers</p>
+                        </div>
+                        <div class="stat-item">
+                            <i class="ph-fill ph-shopping-bag"></i>
+                            <h3>1000+</h3>
+                            <p>Orders</p>
+                        </div>
+                        <div class="stat-item">
+                            <i class="ph-fill ph-check-circle"></i>
+                            <h3>100%</h3>
+                            <p>Fair Pricing</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAQ Section -->
+            <section class="faq section bg-light">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>Frequently Asked Questions</h2>
+                        <p>Got questions? We've got answers.</p>
+                    </div>
+                    <div class="faq-container">
+                        <div class="faq-item">
+                            <button class="faq-btn" onclick="toggleFaq(this)">How do farmers get paid? <i class="ph-bold ph-caret-down"></i></button>
+                            <div class="faq-content">
+                                <p>Farmers receive payments directly to their registered bank accounts within 24 hours of successful delivery. We ensure secure online transactions for everyone.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-btn" onclick="toggleFaq(this)">Is there a fee for using the platform? <i class="ph-bold ph-caret-down"></i></button>
+                            <div class="faq-content">
+                                <p>The platform is completely free for farmers. Buyers pay a small convenience fee on their orders to support our transparent technology layer.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-btn" onclick="toggleFaq(this)">How do you ensure crop quality? <i class="ph-bold ph-caret-down"></i></button>
+                            <div class="faq-content">
+                                <p>We maintain an active community rating and review system. Farmers with consistently high ratings are highlighted and marked as verified reliable sellers.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- ================= FEATURES PAGE ================= -->
+        <section id="view-features" class="page-section">
+            <section class="features section" style="padding-top: 120px;">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>Why Choose AgriConnect?</h2>
+                        <p>We provide the best tools to make trading agricultural produce seamless and profitable.</p>
+                    </div>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="icon-wrapper"><i class="ph-duotone ph-handshake"></i></div>
+                            <h3>Direct Selling</h3>
+                            <p>Eliminate middlemen and get the best value with direct farmer-to-buyer sales.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="icon-wrapper"><i class="ph-duotone ph-cloud-sun"></i></div>
+                            <h3>Weather Insights</h3>
+                            <p>Real-time weather data to optimize farming activities and secure crops.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="icon-wrapper"><i class="ph-duotone ph-trend-up"></i></div>
+                            <h3>Price Prediction</h3>
+                            <p>AI-driven price trends to ensure farmers price their crops competitively.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="icon-wrapper"><i class="ph-duotone ph-plant"></i></div>
+                            <h3>Crop Recommendation</h3>
+                            <p>Smart suggestions on what to plant based on your region and soil data.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- ================= MARKETPLACE PAGE ================= -->
+        <section id="view-marketplace" class="page-section">
+            <section class="marketplace section" style="padding-top: 120px;">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>Marketplace</h2>
+                        <p>Discover fresh produce directly from farmers.</p>
+                    </div>
+                    <!-- Search & Filters -->
+                    <div class="marketplace-controls">
+                        <div class="search-box">
+                            <i class="ph ph-magnifying-glass"></i>
+                            <input type="text" placeholder="Search for crops...">
+                        </div>
+                        <div class="filter-box">
+                            <select id="filter-location" onchange="renderMarketplace()">
+                                <option value="">All Locations</option>
+                                <option value="North Region">North Region</option>
+                                <option value="South Region">South Region</option>
+                                <option value="East Region">East Region</option>
+                                <option value="West Region">West Region</option>
+                            </select>
+                            <select id="filter-category" onchange="renderMarketplace()">
+                                <option value="">All Categories</option>
+                                <option value="Vegetables">Vegetables</option>
+                                <option value="Grains">Grains</option>
+                                <option value="Fruits">Fruits</option>
+                            </select>
+                            <select id="sort-price" onchange="renderMarketplace()">
+                                <option value="">Sort By</option>
+                                <option value="price-low">Price: Low to High</option>
+                                <option value="price-high">Price: High to Low</option>
+                                <option value="newest">Newest First</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Marketplace Grid -->
+                    <div class="market-grid" id="market-grid">
+                        <!-- Items rendered by JS -->
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- ================= PRODUCT DETAILS PAGE ================= -->
+        <section id="view-product-details" class="page-section">
+            <section class="section" style="padding-top: 120px;">
+                <div class="container" id="product-details-container">
+                    <!-- Fetched dynamically via JS -->
+                </div>
+            </section>
+        </section>
+
+        <!-- ================= DASHBOARD PAGE ================= -->
+        <section id="view-dashboard" class="page-section">
+            <section class="dashboard section" style="padding-top: 120px; background-color: var(--clr-bg-light);">
+                <div class="container">
+                    <div class="dashboard-header">
+                        <h2>Dashboard</h2>
+                        <div class="role-switcher">
+                            <button class="role-btn active" data-role="farmer">Farmer View</button>
+                            <button class="role-btn" data-role="buyer">Buyer View</button>
+                            <button class="role-btn" data-role="admin">Admin View</button>
+                        </div>
+                    </div>
+
+                    <!-- Farmer View -->
+                    <div class="dashboard-view active" id="dash-farmer">
+                        <div class="dash-grid-2">
+                            <div class="dash-card">
+                                <h3>Add Product</h3>
+                                <form class="dash-form">
+                                    <input type="text" placeholder="Crop Name" required>
+                                    <input type="number" placeholder="Price per Kg ($)" required>
+                                    <input type="number" placeholder="Available Quantity (Kg)" required>
+                                    <button type="button" class="btn-primary">Add Listing</button>
+                                </form>
+                            </div>
+                            <div class="dash-card">
+                                <h3>My Listings</h3>
+                                <ul class="list-group">
+                                    <li><span>Farm Fresh Tomatoes</span> <span>100kg left</span></li>
+                                    <li><span>Organic Potatoes</span> <span>50kg left</span></li>
+                                    <li><span>Golden Wheat</span> <span>500kg left</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="dash-card mt-4">
+                            <h3>Active Orders & Notifications</h3>
+                            <ul id="dashboard-notifications" class="tracking-list" style="margin-bottom: 16px;">
+                                <!-- Dynamic Notifications -->
+                            </ul>
+                            <table class="dash-table">
+                                <thead><tr><th>Order ID</th><th>Product</th><th>Quantity</th><th>Status</th></tr></thead>
+                                <tbody id="dashboard-orders">
+                                    <!-- Dynamic Orders -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Buyer View -->
+                    <div class="dashboard-view" id="dash-buyer">
+                        <div class="dash-grid-2">
+                            <div class="dash-card">
+                                <h3>My Cart</h3>
+                                <ul class="cart-list">
+                                    <li>
+                                        <div class="cart-item-info">
+                                            <strong>Tomatoes</strong><br><small>20kg x $3.50</small>
+                                        </div>
+                                        <span>$70.00</span>
+                                    </li>
+                                    <li class="cart-total"><strong>Total:</strong> <strong>$70.00</strong></li>
+                                </ul>
+                                <button class="btn-primary w-100" style="margin-top: 16px;">Checkout</button>
+                            </div>
+                            <div class="dash-card">
+                                <h3>Order History & Tracking</h3>
+                                <ul class="tracking-list">
+                                    <li>
+                                        <i class="ph-fill ph-check-circle" style="color:var(--clr-light-green)"></i>
+                                        <div><strong>#ORD-991</strong> Delivered on Oct 12</div>
+                                    </li>
+                                    <li>
+                                        <i class="ph-fill ph-truck" style="color:#f59e0b"></i>
+                                        <div><strong>#ORD-995</strong> On the way</div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Admin View -->
+                    <div class="dashboard-view" id="dash-admin">
+                        <div class="dash-metrics">
+                            <div class="metric"><div class="value">150</div><div class="label">Total Users</div></div>
+                            <div class="metric"><div class="value">320</div><div class="label">Active Products</div></div>
+                            <div class="metric"><div class="value">$12.5K</div><div class="label">Sales Value</div></div>
+                        </div>
+                        <div class="dash-card mt-4">
+                            <h3>Manage Users</h3>
+                            <table class="dash-table">
+                                <thead><tr><th>Name</th><th>Role</th><th>Status</th><th>Action</th></tr></thead>
+                                <tbody>
+                                    <tr><td>John Doe</td><td>Farmer</td><td>Active</td><td><button class="btn-outline btn-small">Ban</button></td></tr>
+                                    <tr><td>Jane Smith</td><td>Buyer</td><td>Active</td><td><button class="btn-outline btn-small">Ban</button></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- ================= SMART FEATURES PAGE ================= -->
+        <section id="view-smart" class="page-section">
+            <section class="smart-features section" style="padding-top: 120px;">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>Smart Agriculture Tools</h2>
+                        <p>Leverage technology for better yields and profits.</p>
+                    </div>
+                    <div class="smart-grid">
+                        
+                        <!-- Local Weather Note -->
+                        <div class="smart-card widget-weather">
+                            <div class="smart-header">
+                                <i class="ph-fill ph-cloud-sun"></i> <h3>Weather-Based Suggestion</h3>
+                            </div>
+                            <div class="weather-content">
+                                <select id="weather-season-input" onchange="getWeatherSuggestion()" style="padding: 8px; width: 100%; border-radius: 8px; border: 1px solid var(--clr-border); margin-bottom: 16px;">
+                                    <option value="">Select Season</option>
+                                    <option value="Rainy">Rainy</option>
+                                    <option value="Summer">Summer</option>
+                                    <option value="Winter">Winter</option>
+                                </select>
+                                <div id="weather-suggestion-output" style="font-weight: 600; padding: 12px; background: var(--clr-bg-light); border-radius: 8px;">
+                                    Awaiting input...
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Price Trends -->
+                        <div class="smart-card widget-trends">
+                            <div class="smart-header">
+                                <i class="ph-fill ph-chart-line-up"></i> <h3>Price Trends (Tomatoes)</h3>
+                            </div>
+                            <div class="trend-chart-dummy">
+                                <div class="bar" style="height: 40%"><span>Jul</span></div>
+                                <div class="bar" style="height: 60%"><span>Aug</span></div>
+                                <div class="bar" style="height: 50%"><span>Sep</span></div>
+                                <div class="bar" style="height: 80%"><span>Oct</span></div>
+                                <div class="bar" style="height: 95%"><span>Nov</span></div>
+                            </div>
+                        </div>
+
+                        <!-- Crop Recommendation -->
+                        <div class="smart-card widget-recommend">
+                            <div class="smart-header">
+                                <i class="ph-fill ph-plant"></i> <h3>Crop Recommendation</h3>
+                            </div>
+                            <form class="recommend-form" id="crop-recommendation-form">
+                                <select id="rec-soil" required>
+                                    <option value="">Select Soil Type</option>
+                                    <option value="Black">Black</option>
+                                    <option value="Red">Red</option>
+                                    <option value="Sandy">Sandy</option>
+                                </select>
+                                <select id="rec-season" required>
+                                    <option value="">Select Season</option>
+                                    <option value="Kharif">Kharif</option>
+                                    <option value="Rabi">Rabi</option>
+                                    <option value="Summer">Summer</option>
+                                </select>
+                                <select id="rec-water" required>
+                                    <option value="">Select Water Availability</option>
+                                    <option value="High">High</option>
+                                    <option value="Medium">Medium</option>
+                                    <option value="Low">Low</option>
+                                </select>
+                                <button type="button" class="btn-primary w-100 mt-2" onclick="calculateCropRecommendation()">Get Recommendation</button>
+                            </form>
+                            <div class="result-box" id="crop-result" style="display:none; margin-top: 16px; padding: 12px; background: rgba(126,217,87,0.2); border-radius: 8px;">
+                                <!-- Rendered dynamically -->
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- ================= CONTACT PAGE ================= -->
+        <section id="view-contact" class="page-section">
+            <section class="contact section" style="padding-top: 120px;">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>Contact Us</h2>
+                        <p>Have questions? We're here to help.</p>
+                    </div>
+                    <div class="contact-grid">
+                        <div class="contact-info">
+                            <h3>Get In Touch</h3>
+                            <p>Reach out to our support team for platform assistance, partnership inquiries, or general questions.</p>
+                            <div class="info-item">
+                                <i class="ph-fill ph-envelope"></i>
+                                <span>support@smartagrimarket.com</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="ph-fill ph-phone"></i>
+                                <span>+1 (800) 123-4567</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="ph-fill ph-map-pin"></i>
+                                <span>123 Green Avenue, Agri Valley, NY</span>
+                            </div>
+                        </div>
+                        <div class="contact-form-card">
+                            <form class="contact-form" onsubmit="event.preventDefault(); sendToWhatsApp();">
+                                <input type="text" id="wa-name" placeholder="Full Name" required>
+                                <input type="tel" id="wa-phone" placeholder="Phone Number" required>
+                                <textarea id="wa-message" placeholder="Your Message" rows="5" required></textarea>
+                                <button type="submit" class="btn-primary w-100" style="background-color: #25D366; color: white; border: none;"><i class="ph-bold ph-whatsapp-logo" style="font-size: 1.2rem;"></i> Send via WhatsApp</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- ================= AUTH PAGE ================= -->
+        <section id="view-auth" class="page-section">
+            <section class="auth section" style="padding-top: 120px; background: url('assets/hero.png') center/cover; min-height: 100vh; position: relative;">
+                <div style="position: absolute; inset: 0; background: rgba(20, 61, 50, 0.8);"></div>
+                <div class="container relative z-index-2">
+                    <div class="auth-box">
+                        <div class="auth-tabs">
+                            <button class="auth-btn active" data-tab="login">Login</button>
+                            <button class="auth-btn" data-tab="register">Register</button>
+                        </div>
+                        <div class="auth-form-container active" id="auth-login">
+                            <h2>Welcome Back</h2>
+                            <form>
+                                <input type="email" placeholder="Email Address" required>
+                                <input type="password" placeholder="Password" required>
+                                <button type="submit" class="btn-primary w-100">Login</button>
+                            </form>
+                        </div>
+                        <div class="auth-form-container" id="auth-register">
+                            <h2>Create Account</h2>
+                            <form>
+                                <input type="text" placeholder="Full Name" required>
+                                <input type="email" placeholder="Email Address" required>
+                                <select required>
+                                    <option value="">Select Role</option>
+                                    <option value="farmer">Farmer</option>
+                                    <option value="buyer">Buyer</option>
+                                </select>
+                                <input type="password" placeholder="Password" required>
+                                <button type="submit" class="btn-primary w-100">Register</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <!-- 1. About Section -->
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <i class="ph-fill ph-plant"></i>
+                    Smart Agri Market
+                </a>
+                <p>Connecting farmers and buyers without middlemen using smart tech. Experience fair prices and direct delivery.</p>
+                
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Subscribe to newsletter" required>
+                    <button type="submit" class="btn-primary btn-small"><i class="ph-bold ph-paper-plane-right"></i></button>
+                </form>
+
+                <div class="social-icons" style="margin-top: 24px;">
+                    <a href="#"><i class="ph-fill ph-facebook-logo"></i></a>
+                    <a href="#"><i class="ph-fill ph-instagram-logo"></i></a>
+                    <a href="#"><i class="ph-fill ph-linkedin-logo"></i></a>
+                </div>
+            </div>
+
+            <!-- 2. Quick Links -->
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#" onclick="navigateTo('home')">Home</a>
+                <a href="#" onclick="navigateTo('marketplace')">Marketplace</a>
+                <a href="#" onclick="navigateTo('features')">About Us</a>
+                <a href="#" onclick="navigateTo('contact')">Contact</a>
+                <a href="#" onclick="navigateTo('auth')">Login / Register</a>
+            </div>
+
+            <!-- 3. Contact Information -->
+            <div class="footer-contact">
+                <h3>Contact Info</h3>
+                <p><i class="ph-fill ph-map-pin"></i> 123 Green Avenue, Nashik, Maharashtra, India</p>
+                <p><i class="ph-fill ph-phone"></i> +91 98765 43210</p>
+                <p><i class="ph-fill ph-envelope"></i> support@smartagrimarket.com</p>
+            </div>
+
+            <!-- 4. Map Section -->
+            <div class="footer-map">
+                <h3 style="font-size: 1.2rem; margin-bottom: 24px; color: var(--clr-white);">Our Location</h3>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d119981.38555294318!2d73.70014798152377!3d19.991105344485547!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bdcba17b8893901%3A0x6739f72765b263ab!2sNashik%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                        width="100%" 
+                        height="180" 
+                        style="border:0; border-radius: 8px;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Bottom Bar -->
+        <div class="footer-bottom">
+            <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
+                <p style="margin:0; color: rgba(255, 255, 255, 0.5);">&copy; 2026 Smart Agriculture Marketplace. All rights reserved.</p>
+                <div class="bottom-links">
+                    <a href="#" style="color: rgba(255, 255, 255, 0.5); text-decoration: none; margin-right: 12px; transition: color 0.3s;">Terms of Service</a>
+                    <span style="color: rgba(255, 255, 255, 0.3); margin-right: 12px;">|</span>
+                    <a href="#" style="color: rgba(255, 255, 255, 0.5); text-decoration: none; transition: color 0.3s;">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Toggle Logic
+        function toggleFaq(btn) {
+            const item = btn.parentElement;
+            item.classList.toggle('active');
+        }
+
+        // SPA Logic Main Navigation
+        function navigateTo(targetId) {
+            // Hide all sections
+            document.querySelectorAll('.page-section').forEach(sec => sec.classList.remove('active'));
+            // Show target
+            const targetSection = document.getElementById('view-' + targetId);
+            if(targetSection) targetSection.classList.add('active');
+
+            // Update nav links
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('active');
+                if(link.getAttribute('data-target') === targetId) {
+                    link.classList.add('active');
+                }
+            });
+
+            // Scroll to top
+            window.scrollTo(0, 0);
+            
+            // Render specific components if needed
+            if(targetId === 'marketplace') { renderMarketplace(); }
+        }
+
+        // Attach event listeners to Nav Links
+        document.querySelectorAll('.nav-link, .logo').forEach(el => {
+            el.addEventListener('click', (e) => {
+                e.preventDefault();
+                const target = el.getAttribute('data-target');
+                if(target) navigateTo(target);
+            });
+        });
+
+        // Navbar Scrolled Effect
+        const navbar = document.querySelector('.navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Dashboard Role Switcher
+        document.querySelectorAll('.role-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.role-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const role = btn.getAttribute('data-role');
+                document.querySelectorAll('.dashboard-view').forEach(view => view.classList.remove('active'));
+                document.getElementById('dash-' + role).classList.add('active');
+            });
+        });
+
+        // Auth Tabs Switcher
+        document.querySelectorAll('.auth-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.auth-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const tab = btn.getAttribute('data-tab');
+                document.querySelectorAll('.auth-form-container').forEach(view => view.classList.remove('active'));
+                document.getElementById('auth-' + tab).classList.add('active');
+            });
+        });
+
+        // ================= DUAL BACKEND & OFFLINE FALLBACK INTEGRATION =================
+        const API_URL = "http://localhost:8080/api";
+        let currentCrops = [];
+
+        // Offline Fallback Database
+        const fallbackCrops = [
+            { id: 1, type: "Tomatoes", category: "Vegetables", name: "Farm Fresh Tomatoes", farm: "Green Valley", location: "North Region", price: 3.50, previous_price: 3.20, quantity: 150, unit: "kg", badge: "Organic", img: "assets/tomatoes.png", desc: "Fresh organic tomatoes." },
+            { id: 7, type: "Tomatoes", category: "Vegetables", name: "Red Tomatoes", farm: "East Side", location: "East Region", price: 3.00, previous_price: 3.50, quantity: 8, unit: "kg", badge: "Fresh", img: "assets/tomatoes.png", desc: "Juicy red tomatoes on sale." },
+            { id: 2, type: "Wheat", category: "Grains", name: "Golden Wheat", farm: "Sunrise Acres", location: "South Region", price: 1.20, previous_price: 1.20, quantity: 800, unit: "kg", badge: "Premium", img: "assets/wheat.png", desc: "High-quality golden wheat." },
+            { id: 3, type: "Potatoes", category: "Vegetables", name: "Organic Potatoes", farm: "Heritage Roots", location: "West Region", price: 2.10, previous_price: 2.30, quantity: 5, unit: "kg", badge: "Organic", img: "assets/potatoes.png", desc: "Earthy and nutrient-rich." },
+            { id: 4, type: "Carrots", category: "Vegetables", name: "Fresh Carrots", farm: "Happy Soil", location: "North Region", price: 1.80, previous_price: 1.70, quantity: 120, unit: "kg", badge: "Fresh", img: "assets/carrots.png", desc: "Crunchy sweet carrots." },
+            { id: 5, type: "Apples", category: "Fruits", name: "Sweet Apples", farm: "Orchard Hills", location: "East Region", price: 4.50, previous_price: 4.50, quantity: 200, unit: "kg", badge: "Premium", img: "assets/apples.png", desc: "Crisp sweet apples." }
+        ];
+        let fallbackOrders = [];
+        let fallbackNotifs = [];
+
+        async function renderMarketplace() {
+            const locFilter = document.getElementById('filter-location').value;
+            const catFilter = document.getElementById('filter-category').value;
+            const sortFilter = document.getElementById('sort-price').value;
+            const grid = document.getElementById('market-grid');
+
+            let filtered = [];
+            try {
+                const res = await fetch(`${API_URL}/crops?location=${encodeURIComponent(locFilter)}`);
+                filtered = await res.json();
+            } catch (e) {
+                // Offline fallback logic
+                const minPrices = {};
+                fallbackCrops.forEach(c => { if (!minPrices[c.type] || c.price < minPrices[c.type]) minPrices[c.type] = c.price; });
+                filtered = fallbackCrops.filter(c => (locFilter === "" || c.location === locFilter)).map(c => {
+                    return {...c, isBestDeal: (c.price === minPrices[c.type]), isLowStock: c.quantity < 10,
+                        trendIcon: c.price > c.previous_price ? "📈 Price Increasing" : (c.price < c.previous_price ? "📉 Price Decreasing" : "➖ Stable Price"),
+                        trendColor: c.price > c.previous_price ? "red" : (c.price < c.previous_price ? "green" : "gray")
+                    };
+                });
+            }
+
+            if (catFilter !== "") filtered = filtered.filter(c => c.category === catFilter);
+            if (sortFilter === "price-low") filtered.sort((a,b) => a.price - b.price);
+            if (sortFilter === "price-high") filtered.sort((a,b) => b.price - a.price);
+
+            currentCrops = filtered; 
+
+            grid.innerHTML = filtered.map(crop => {
+                let bestDealBadge = crop.isBestDeal ? `<span style="background: gold; padding: 4px 8px; border-radius: 4px; font-weight: bold; font-size: 0.8rem; margin-top: 4px; display: inline-block;">🏆 Best Deal</span>` : "";
+                let stockAlert = crop.isLowStock ? `<span style="background: red; color: white; padding: 4px 8px; border-radius: 4px; font-weight: bold; font-size: 0.8rem; margin-top: 4px; display: inline-block;">⚠️ Low Stock</span>` : "";
+                return `
+                <div class="crop-card" style="cursor: pointer;" onclick="openProductDetails(${crop.id})">
+                    <div class="crop-img">
+                        <img src="${crop.img}" alt="${crop.name}" onerror="this.src='https://placehold.co/400x300?text=Produce'">
+                        <span class="crop-badge">${crop.badge}</span>
+                    </div>
+                    <div class="crop-info">
+                        <h3>${crop.name} <span style="font-size: 0.85rem; color: var(--clr-text-muted);">(${crop.location})</span></h3>
+                        <p class="farm-name"><i class="ph-fill ph-map-pin"></i> ${crop.farm}</p>
+                        <p style="font-size: 0.9rem; color: var(--clr-text-muted); margin-bottom: 4px;">Qty Available: <strong>${crop.quantity} ${crop.unit}</strong></p>
+                        <p style="font-size: 0.85rem; color: ${crop.trendColor}; font-weight: bold; margin-bottom: 8px;">${crop.trendIcon}</p>
+                        ${bestDealBadge} ${stockAlert}
+                        <div class="crop-price-row" style="margin-top: 12px;">
+                            <span class="price">$${crop.price.toFixed(2)} <span>/ ${crop.unit}</span></span>
+                            <button class="btn-buy" onclick="event.stopPropagation(); placeOrder(${crop.id})"><i class="ph-bold ph-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>`;
+            }).join('');
+            if (filtered.length === 0) grid.innerHTML = "<p>No crops found matching filters.</p>";
+        }
+
+        async function calculateCropRecommendation() {
+            const soil = document.getElementById('rec-soil').value;
+            const season = document.getElementById('rec-season').value;
+            const water = document.getElementById('rec-water').value;
+            const resultBox = document.getElementById('crop-result');
+
+            if(!soil || !season || !water) {
+                resultBox.style.display = "block"; resultBox.innerHTML = `<strong>Error:</strong> Please fill all fields.`; return;
+            }
+
+            try {
+                const res = await fetch(`${API_URL}/recommend?soil=${soil}&season=${season}&water=${water}`);
+                const data = await res.json();
+                resultBox.style.display = "block";
+                resultBox.innerHTML = `<strong>Recommended:</strong> ${data.recommendation} <br><small style="color:var(--clr-text-muted)">Logic Rule Applied: ${data.rule}</small>`;
+            } catch(e) {
+                let rec = "Corn, Sorghum", rule = "Offline Fallback";
+                if (soil === "Black" && season === "Kharif") { rec = "Cotton, Soybean"; rule = "(Black Soil + Kharif)"; }
+                else if (soil === "Sandy" && water === "Low") { rec = "Millet"; rule = "(Sandy + Low Water)"; }
+                else if (season === "Rabi") { rec = "Wheat, Gram"; rule = "(Rabi Season)"; }
+                resultBox.style.display = "block";
+                resultBox.innerHTML = `<strong>Recommended:</strong> ${rec} <br><small style="color:var(--clr-text-muted)">Logic Rule Applied: ${rule}</small><br><small style="color:red">[Offline Mode]</small>`;
+            }
+        }
+
+        async function getWeatherSuggestion() {
+            const season = document.getElementById('weather-season-input').value;
+            const output = document.getElementById('weather-suggestion-output');
+            if(!season) { output.innerHTML = "Awaiting input..."; return; }
+            try {
+                const res = await fetch(`${API_URL}/weather?season=${season}`);
+                const data = await res.json();
+                output.innerHTML = data.suggestion;
+            } catch(e) {
+                if (season === "Rainy") output.innerHTML = "<span style='color: blue;'>🌧️ Avoid irrigation. Natural moisture is sufficient. <small>[Offline]</small></span>";
+                else if (season === "Summer") output.innerHTML = "<span style='color: red;'>☀️ Increase watering to counter high evaporation. <small>[Offline]</small></span>";
+                else if (season === "Winter") output.innerHTML = "<span style='color: darkgreen;'>❄️ Moderate watering. Protect crops from frost. <small>[Offline]</small></span>";
+            }
+        }
+
+        async function placeOrder(id) {
+            try {
+                const res = await fetch(`${API_URL}/order?id=${id}`, { method: 'POST' });
+                const data = await res.json();
+                if(data.success) { alert(data.message); renderMarketplace(); renderDashboardData(); }
+                else { alert("Order failed. Item might be out of stock."); }
+            } catch(e) {
+                const crop = fallbackCrops.find(c => c.id === id);
+                if (crop && crop.quantity > 0) {
+                    crop.quantity -= 1;
+                    const orderId = '#ORD-' + Math.floor(1000 + Math.random() * 9000);
+                    fallbackOrders.push({id: orderId, product: crop.name, qty: '1kg', status: 'Pending'});
+                    fallbackNotifs.push(`Offline Order placed for ${crop.name} (${orderId})`);
+                    alert(`${crop.name} ordered offline!`);
+                    renderMarketplace(); renderDashboardData();
+                } else alert("Offline Order failed. Out of stock.");
+            }
+        }
+
+        async function renderDashboardData() {
+            let data = { notifications: [], orders: [] };
+            try {
+                const res = await fetch(`${API_URL}/dashboard`);
+                data = await res.json();
+            } catch(e) {
+                // Offline fallback logic
+                data.notifications = fallbackNotifs;
+                data.orders = fallbackOrders;
+            }
+            
+            const notifUI = document.getElementById('dashboard-notifications');
+            if(notifUI) {
+                notifUI.innerHTML = data.notifications.map(n => `<li><i class="ph-fill ph-bell" style="color:var(--clr-light-green)"></i> <div>${n}</div></li>`).join('');
+                if(data.notifications.length === 0) notifUI.innerHTML = "<li>No new notifications.</li>";
+            }
+            const ordersUI = document.getElementById('dashboard-orders');
+            if(ordersUI) {
+                ordersUI.innerHTML = data.orders.map(o => `<tr><td>${o.id}</td><td>${o.product}</td><td>${o.qty}</td><td><span class="status pending">${o.status}</span></td></tr>`).join('');
+                if(data.orders.length === 0) ordersUI.innerHTML = "<tr><td colspan='4'>No orders yet.</td></tr>";
+            }
+        }
+
+        function openProductDetails(id) {
+            const crop = currentCrops.find(c => c.id === id); // Use fetched state
+            if(!crop) return;
+            const container = document.getElementById('product-details-container');
+            container.innerHTML = `
+                <div style="display: flex; gap: 40px; flex-wrap: wrap;">
+                    <div style="flex: 1; min-width: 300px; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-sm);">
+                        <img src="${crop.img}" alt="${crop.name}" onerror="this.src='https://placehold.co/600x400?text=Produce'" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div style="flex: 1; min-width: 300px; display: flex; flex-direction: column; justify-content: center;">
+                        <button onclick="navigateTo('marketplace')" class="btn-outline btn-small" style="align-self: flex-start; margin-bottom: 24px;"><i class="ph-bold ph-arrow-left"></i> Back to Market</button>
+                        <h2 style="font-size: 2.5rem; color: var(--clr-dark-green); margin-bottom: 8px;">${crop.name} <span class="crop-badge" style="position: static; display: inline-block; font-size: 1rem; vertical-align: middle;">${crop.badge}</span></h2>
+                        <p class="farm-name" style="font-size: 1.1rem;"><i class="ph-fill ph-map-pin"></i> ${crop.farm}</p>
+                        <p style="margin: 20px 0; font-size: 1.1rem; color: var(--clr-text-muted); line-height: 1.8;">${crop.desc}</p>
+                        <div style="margin-bottom: 24px; padding: 16px; background: var(--clr-bg-light); border-radius: var(--radius-md);">
+                            <span style="font-size: 2rem; font-family: var(--font-heading); font-weight: 700; color: var(--clr-dark-green);">$${crop.price.toFixed(2)}</span>
+                            <span style="color: var(--clr-text-muted);">/ ${crop.unit}</span>
+                            <p style="margin-top: 8px; font-weight: 500; color: var(--clr-text-dark);">Available: ${crop.quantity} ${crop.unit}</p>
+                        </div>
+                        <button class="btn-primary" onclick="alert('Added to cart!')" style="max-width: 200px;"><i class="ph-bold ph-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+            `;
+            navigateTo('product-details');
+        }
+
+        // WhatsApp Integration
+        function sendToWhatsApp() {
+            const name = document.getElementById('wa-name').value.trim();
+            const phone = document.getElementById('wa-phone').value.trim();
+            const message = document.getElementById('wa-message').value.trim();
+            
+            if (!name || !phone || !message) {
+                alert("Please fill all fields before sending.");
+                return;
+            }
+            
+            // Provide the phone number in international format without '+' or spaces
+            const adminPhone = "919876543210"; 
+            const whatsappMsg = `Hello Smart Agri Market,%0A%0A*Name:* ${name}%0A*Phone:* ${phone}%0A*Message:* ${message}`;
+            
+            const whatsappUrl = `https://wa.me/${adminPhone}?text=${whatsappMsg}`;
+            window.open(whatsappUrl, '_blank');
+        }
+    </script>
+</body>
+</html>
